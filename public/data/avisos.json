@@ -1,5 +1,30 @@
 [
  {
+  "torneoId": 539,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Lyon Fc: oficial 35, por resultados 29"
+ },
+ {
+  "torneoId": 539,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Larrobla FC: oficial 27, por resultados 24"
+ },
+ {
+  "torneoId": 539,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Niubeel: oficial 26, por resultados 20"
+ },
+ {
+  "torneoId": 539,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Hermandad: oficial 20, por resultados 17"
+ },
+ {
+  "torneoId": 539,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Buitres FC: oficial 9, por resultados 6"
+ },
+ {
   "torneoId": 538,
   "tipo": "ajuste-de-puntos",
   "detalle": "Regum Fc: oficial 32, por resultados 28"
@@ -45,31 +70,6 @@
   "detalle": "Polo Bamba F.C.: oficial 2, por resultados 1"
  },
  {
-  "torneoId": 539,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Lyon Fc: oficial 35, por resultados 29"
- },
- {
-  "torneoId": 539,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Larrobla FC: oficial 27, por resultados 24"
- },
- {
-  "torneoId": 539,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Niubeel: oficial 26, por resultados 20"
- },
- {
-  "torneoId": 539,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Hermandad: oficial 20, por resultados 17"
- },
- {
-  "torneoId": 539,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Buitres FC: oficial 9, por resultados 6"
- },
- {
   "torneoId": 540,
   "tipo": "ajuste-de-puntos",
   "detalle": "Carlos magno fc: oficial 33, por resultados 27"
@@ -90,49 +90,14 @@
   "detalle": "Saint Higadoff: oficial 15, por resultados 12"
  },
  {
-  "torneoId": 554,
+  "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "La Bufarra: oficial 22, por resultados 19"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Prestcold FC: oficial 10, por resultados 9"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Bomba: oficial 5, por resultados 4"
- },
- {
-  "torneoId": 556,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "AS Rústicos: oficial 27, por resultados 24"
- },
- {
-  "torneoId": 556,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Deportivo Casavalle FC: oficial 23, por resultados 20"
- },
- {
-  "torneoId": 556,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Petro FC: oficial 17, por resultados 14"
- },
- {
-  "torneoId": 556,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Colón FC: oficial 12, por resultados 9"
+  "detalle": "Venta F.C: oficial 29, por resultados 27"
  },
  {
   "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Venta F.C: oficial 28, por resultados 27"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "F.C. Barril (S): oficial 26, por resultados 23"
+  "detalle": "F.C. Barril (S): oficial 27, por resultados 23"
  },
  {
   "torneoId": 547,
@@ -142,12 +107,12 @@
  {
   "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "San Diego FC: oficial 21, por resultados 18"
+  "detalle": "Funebreros FC: oficial 23, por resultados 17"
  },
  {
   "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Funebreros FC: oficial 20, por resultados 17"
+  "detalle": "San Diego FC: oficial 21, por resultados 18"
  },
  {
   "torneoId": 547,
@@ -157,7 +122,12 @@
  {
   "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Birra Fratelli FC: oficial 7, por resultados 6"
+  "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
+ },
+ {
+  "torneoId": 552,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Esfinter de Milan: oficial 19, por resultados 16"
  },
  {
   "torneoId": 557,
@@ -183,6 +153,71 @@
   "torneoId": 557,
   "tipo": "ajuste-de-puntos",
   "detalle": "Man Red: oficial 5, por resultados 4"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Bufarra: oficial 22, por resultados 19"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Prestcold FC: oficial 10, por resultados 9"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Bomba: oficial 5, por resultados 4"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Doble Fibra: oficial 23, por resultados 22"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Barkai: oficial 20, por resultados 19"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Fratelli FC: oficial 17, por resultados 16"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Deportivo Pilze: oficial 16, por resultados 15"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Falta Envido FC: oficial 15, por resultados 14"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "COVIMT 10: oficial 12, por resultados 11"
+ },
+ {
+  "torneoId": 556,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "AS Rústicos: oficial 27, por resultados 24"
+ },
+ {
+  "torneoId": 556,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Deportivo Casavalle FC: oficial 23, por resultados 20"
+ },
+ {
+  "torneoId": 556,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Petro FC: oficial 17, por resultados 14"
+ },
+ {
+  "torneoId": 556,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Colón FC: oficial 12, por resultados 9"
  },
  {
   "torneoId": 558,
@@ -218,5 +253,20 @@
   "torneoId": 558,
   "tipo": "ajuste-de-puntos",
   "detalle": "Del Oeste FC: oficial 7, por resultados 4"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Salto Fc: oficial 32, por resultados 31"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Bassel FC: oficial 28, por resultados 25"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "C.S y D La U: oficial 26, por resultados 25"
  }
 ]
