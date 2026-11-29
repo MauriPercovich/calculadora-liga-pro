@@ -142,7 +142,32 @@
  {
   "torneoId": 554,
   "tipo": "ajuste-de-puntos",
+  "detalle": "Porte FC (D): oficial 34, por resultados 33"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Costa FC: oficial 26, por resultados 23"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "FC Fernetbache (D): oficial 24, por resultados 23"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
   "detalle": "La Bufarra: oficial 22, por resultados 19"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Berges FC (D): oficial 17, por resultados 14"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Falta Envido (D): oficial 12, por resultados 9"
  },
  {
   "torneoId": 554,
