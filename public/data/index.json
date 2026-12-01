@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-11-30T02:16:40.260Z",
+ "actualizado": "2026-12-01T02:08:35.226Z",
  "torneo": "Clausura 2026",
  "divisionales": [
   {
@@ -473,8 +473,8 @@
    "ultimaJugada": 13,
    "totalFechas": 13,
    "esPrimera": true,
-   "jugados": 90,
-   "restantes": 1,
+   "jugados": 91,
+   "restantes": 0,
    "picantes": [
     {
      "partido": {
@@ -499,10 +499,10 @@
        "equipoId": 159,
        "objetivo": "campeon",
        "de": 0.448,
-       "a": 0.665
+       "a": 0.663
       }
      ],
-     "max": 0.21700000000000003
+     "max": 0.21500000000000002
     },
     {
      "partido": {
@@ -567,7 +567,7 @@
        "equipoId": 145,
        "objetivo": "campeon",
        "de": 0.206,
-       "a": 0.222
+       "a": 0.227
       }
      ],
      "max": 0.10999999999999999
@@ -601,7 +601,7 @@
        "equipoId": 706,
        "objetivo": "campeon",
        "de": 0.077,
-       "a": 0.113
+       "a": 0.11
       }
      ],
      "max": 0.058
@@ -673,18 +673,18 @@
      "pts": 21
     },
     {
-     "id": 44,
-     "nombre": "Cachengue",
-     "slug": "cachengue",
-     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/65fc2fb5937f7.jpg",
-     "pos": 9,
-     "pts": 14
-    },
-    {
      "id": 2,
      "nombre": "Aston Birra",
      "slug": "aston-birra",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/5ed5882b4572a.png",
+     "pos": 9,
+     "pts": 17
+    },
+    {
+     "id": 44,
+     "nombre": "Cachengue",
+     "slug": "cachengue",
+     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/65fc2fb5937f7.jpg",
      "pos": 10,
      "pts": 14
     },

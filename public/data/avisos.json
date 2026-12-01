@@ -35,6 +35,76 @@
   "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
  },
  {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Salto Fc: oficial 32, por resultados 31"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Bassel FC: oficial 28, por resultados 25"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "C.S y D La U: oficial 26, por resultados 25"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Real Merengual FC: oficial 24, por resultados 23"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Bilardo FC: oficial 24, por resultados 23"
+ },
+ {
+  "torneoId": 550,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Aluvion FC: oficial 21, por resultados 18"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Cimarrón FC (S): oficial 34, por resultados 31"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Klub Polonio: oficial 29, por resultados 26"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Doble Fibra: oficial 23, por resultados 22"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Barkai: oficial 20, por resultados 19"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Fratelli FC: oficial 17, por resultados 16"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Deportivo Pilze: oficial 16, por resultados 15"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Falta Envido FC: oficial 15, por resultados 14"
+ },
+ {
+  "torneoId": 551,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "COVIMT 10: oficial 12, por resultados 11"
+ },
+ {
   "torneoId": 552,
   "tipo": "ajuste-de-puntos",
   "detalle": "La Ley del Ex: oficial 34, por resultados 31"
@@ -108,75 +178,5 @@
   "torneoId": 554,
   "tipo": "ajuste-de-puntos",
   "detalle": "La Bomba: oficial 5, por resultados 4"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Salto Fc: oficial 32, por resultados 31"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Bassel FC: oficial 28, por resultados 25"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "C.S y D La U: oficial 26, por resultados 25"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Real Merengual FC: oficial 24, por resultados 23"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Bilardo FC: oficial 24, por resultados 23"
- },
- {
-  "torneoId": 550,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Aluvion FC: oficial 21, por resultados 18"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Cimarrón FC (S): oficial 34, por resultados 31"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Klub Polonio: oficial 29, por resultados 26"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Doble Fibra: oficial 23, por resultados 22"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Barkai: oficial 20, por resultados 19"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Fratelli FC: oficial 17, por resultados 16"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Deportivo Pilze: oficial 16, por resultados 15"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Falta Envido FC: oficial 15, por resultados 14"
- },
- {
-  "torneoId": 551,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "COVIMT 10: oficial 12, por resultados 11"
  }
 ]
