@@ -1,40 +1,5 @@
 [
  {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Venta F.C: oficial 29, por resultados 27"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "F.C. Barril (S): oficial 27, por resultados 23"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Sol Oriental: oficial 24, por resultados 23"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Funebreros FC: oficial 23, por resultados 17"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "San Diego FC: oficial 21, por resultados 18"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Intrepidos fc: oficial 11, por resultados 10"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
- },
- {
   "torneoId": 550,
   "tipo": "ajuste-de-puntos",
   "detalle": "Salto Fc: oficial 32, por resultados 31"
@@ -103,6 +68,41 @@
   "torneoId": 551,
   "tipo": "ajuste-de-puntos",
   "detalle": "COVIMT 10: oficial 12, por resultados 11"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Venta F.C: oficial 29, por resultados 27"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "F.C. Barril (S): oficial 27, por resultados 23"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Sol Oriental: oficial 24, por resultados 23"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Funebreros FC: oficial 23, por resultados 17"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "San Diego FC: oficial 21, por resultados 18"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Intrepidos fc: oficial 11, por resultados 10"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
  },
  {
   "torneoId": 552,

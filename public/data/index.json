@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-01T02:08:35.226Z",
+ "actualizado": "2026-12-01T16:16:49.979Z",
  "torneo": "Clausura 2026",
  "divisionales": [
   {
@@ -1477,8 +1477,8 @@
    "ultimaJugada": 15,
    "totalFechas": 15,
    "esPrimera": false,
-   "jugados": 104,
-   "restantes": 1,
+   "jugados": 105,
+   "restantes": 0,
    "picantes": [
     {
      "partido": {
@@ -1503,10 +1503,10 @@
        "equipoId": 571,
        "objetivo": "campeon",
        "de": 0.426,
-       "a": 0.646
+       "a": 0.648
       }
      ],
-     "max": 0.22000000000000003
+     "max": 0.22200000000000003
     },
     {
      "partido": {
@@ -1531,10 +1531,10 @@
        "equipoId": 1256,
        "objetivo": "campeon",
        "de": 0.527,
-       "a": 0.316
+       "a": 0.312
       }
      ],
-     "max": 0.21100000000000002
+     "max": 0.21500000000000002
     },
     {
      "partido": {
@@ -1704,7 +1704,7 @@
      "slug": "juana-chard",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69690704354b0.png",
      "pos": 14,
-     "pts": 4
+     "pts": 5
     },
     {
      "id": 1285,
@@ -1712,7 +1712,7 @@
      "slug": "la-axioneta",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/4bd7c197dbfb2568aa1b4876fd5a5c3d.jpg",
      "pos": 15,
-     "pts": 1
+     "pts": 2
     }
    ]
   },
