@@ -1,33 +1,83 @@
 [
  {
-  "torneoId": 550,
+  "torneoId": 545,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Salto Fc: oficial 32, por resultados 31"
+  "detalle": "Estivao ATR (M): oficial 33, por resultados 30"
  },
  {
-  "torneoId": 550,
+  "torneoId": 545,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Bassel FC: oficial 28, por resultados 25"
+  "detalle": "Real Merengual FC M: oficial 26, por resultados 23"
  },
  {
-  "torneoId": 550,
+  "torneoId": 545,
   "tipo": "ajuste-de-puntos",
-  "detalle": "C.S y D La U: oficial 26, por resultados 25"
+  "detalle": "Estrella Blanca: oficial 21, por resultados 18"
  },
  {
-  "torneoId": 550,
+  "torneoId": 545,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Real Merengual FC: oficial 24, por resultados 23"
+  "detalle": "Chiche FC: oficial 18, por resultados 15"
  },
  {
-  "torneoId": 550,
+  "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Bilardo FC: oficial 24, por resultados 23"
+  "detalle": "Venta F.C: oficial 29, por resultados 27"
  },
  {
-  "torneoId": 550,
+  "torneoId": 547,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Aluvion FC: oficial 21, por resultados 18"
+  "detalle": "F.C. Barril (S): oficial 27, por resultados 23"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Sol Oriental: oficial 24, por resultados 23"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Funebreros FC: oficial 23, por resultados 17"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "San Diego FC: oficial 21, por resultados 18"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Intrepidos fc: oficial 11, por resultados 10"
+ },
+ {
+  "torneoId": 547,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Aston Montevideo: oficial 31, por resultados 28"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Seupo F.C: oficial 28, por resultados 27"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Vagabanda: oficial 27, por resultados 26"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "By Hormiga: oficial 25, por resultados 22"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Bresca FC: oficial 10, por resultados 7"
  },
  {
   "torneoId": 551,
@@ -70,39 +120,34 @@
   "detalle": "COVIMT 10: oficial 12, por resultados 11"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Venta F.C: oficial 29, por resultados 27"
+  "detalle": "Salto Fc: oficial 32, por resultados 31"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "F.C. Barril (S): oficial 27, por resultados 23"
+  "detalle": "Bassel FC: oficial 28, por resultados 25"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Sol Oriental: oficial 24, por resultados 23"
+  "detalle": "C.S y D La U: oficial 26, por resultados 25"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Funebreros FC: oficial 23, por resultados 17"
+  "detalle": "Real Merengual FC: oficial 24, por resultados 23"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "San Diego FC: oficial 21, por resultados 18"
+  "detalle": "Bilardo FC: oficial 24, por resultados 23"
  },
  {
-  "torneoId": 547,
+  "torneoId": 550,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Intrepidos fc: oficial 11, por resultados 10"
- },
- {
-  "torneoId": 547,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Birra Fratelli FC: oficial 10, por resultados 6"
+  "detalle": "Aluvion FC: oficial 21, por resultados 18"
  },
  {
   "torneoId": 552,
