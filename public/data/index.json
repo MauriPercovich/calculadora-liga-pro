@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-05T20:33:31.257Z",
+ "actualizado": "2026-12-06T20:34:13.832Z",
  "torneo": "Clausura 2026",
  "divisionales": [
   {
@@ -876,7 +876,7 @@
      "slug": "la-bufarra",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/60e3aab26deb9.png",
      "pos": 5,
-     "pts": 22
+     "pts": 23
     },
     {
      "id": 707,
@@ -884,7 +884,7 @@
      "slug": "berges-fc-d",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/63e0dadc82e3b.png",
      "pos": 6,
-     "pts": 17
+     "pts": 18
     },
     {
      "id": 1178,
@@ -950,6 +950,68 @@
    "picantes": [
     {
      "partido": {
+      "id": 30951,
+      "fecha": 13,
+      "dia": "2026-11-29",
+      "hora": null,
+      "cancha": "Pro Fútbol",
+      "a": 1289,
+      "b": 121,
+      "golesA": 2,
+      "golesB": 1,
+      "fase": "regular"
+     },
+     "antes": [
+      0.3804554650235261,
+      0.16711715634233612,
+      0.4524273786341378
+     ],
+     "cambios": [
+      {
+       "equipoId": 121,
+       "objetivo": "asciende",
+       "de": 1,
+       "a": 0
+      },
+      {
+       "equipoId": 1289,
+       "objetivo": "campeon",
+       "de": 0.355,
+       "a": 0.137
+      }
+     ],
+     "max": 1
+    },
+    {
+     "partido": {
+      "id": 30949,
+      "fecha": 13,
+      "dia": "2026-11-29",
+      "hora": null,
+      "cancha": "Pro Fútbol",
+      "a": 1193,
+      "b": 888,
+      "golesA": 3,
+      "golesB": 9,
+      "fase": "regular"
+     },
+     "antes": [
+      0.26329078241441817,
+      0.17784573738630538,
+      0.5588634801992766
+     ],
+     "cambios": [
+      {
+       "equipoId": 888,
+       "objetivo": "asciende",
+       "de": 0.075,
+       "a": 1
+      }
+     ],
+     "max": 0.925
+    },
+    {
+     "partido": {
       "id": 30950,
       "fecha": 13,
       "dia": "2026-11-29",
@@ -970,51 +1032,17 @@
       {
        "equipoId": 873,
        "objetivo": "asciende",
-       "de": 0.646,
+       "de": 0.666,
        "a": 1
       },
       {
        "equipoId": 925,
        "objetivo": "desciende",
-       "de": 0.166,
+       "de": 0.168,
        "a": 0
       }
      ],
-     "max": 0.354
-    },
-    {
-     "partido": {
-      "id": 30951,
-      "fecha": 13,
-      "dia": "2026-11-29",
-      "hora": null,
-      "cancha": "Pro Fútbol",
-      "a": 1289,
-      "b": 121,
-      "golesA": 2,
-      "golesB": 1,
-      "fase": "regular"
-     },
-     "antes": [
-      0.3804554650235261,
-      0.16711715634233612,
-      0.4524273786341378
-     ],
-     "cambios": [
-      {
-       "equipoId": 1289,
-       "objetivo": "campeon",
-       "de": 0.358,
-       "a": 0.662
-      },
-      {
-       "equipoId": 121,
-       "objetivo": "campeon",
-       "de": 0.237,
-       "a": 0.137
-      }
-     ],
-     "max": 0.30400000000000005
+     "max": 0.33399999999999996
     },
     {
      "partido": {
@@ -1038,71 +1066,37 @@
       {
        "equipoId": 1291,
        "objetivo": "asciende",
-       "de": 0.275,
+       "de": 0.259,
        "a": 0
       }
      ],
-     "max": 0.275
-    },
-    {
-     "partido": {
-      "id": 30953,
-      "fecha": 13,
-      "dia": "2026-11-29",
-      "hora": null,
-      "cancha": "Pro Fútbol",
-      "a": 1197,
-      "b": 698,
-      "golesA": 2,
-      "golesB": 5,
-      "fase": "regular"
-     },
-     "antes": [
-      0.1579194074178854,
-      0.1443511396584217,
-      0.6977294529236929
-     ],
-     "cambios": [
-      {
-       "equipoId": 698,
-       "objetivo": "campeon",
-       "de": 0.361,
-       "a": 0.147
-      },
-      {
-       "equipoId": 1197,
-       "objetivo": "desciende",
-       "de": 0.834,
-       "a": 1
-      }
-     ],
-     "max": 0.214
+     "max": 0.259
     }
    ],
    "equipos": [
-    {
-     "id": 1289,
-     "nombre": "LF Buceo",
-     "slug": "lf-buceo",
-     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/dcfb6f2b157df6fa3e924dd57c336072.jpg",
-     "pos": 1,
-     "pts": 28
-    },
     {
      "id": 698,
      "nombre": "1987 FUNF",
      "slug": "1987-funf",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/660d57f222148.jpg",
-     "pos": 2,
-     "pts": 27
+     "pos": 1,
+     "pts": 31
     },
     {
-     "id": 121,
-     "nombre": "MFC Montevideo",
-     "slug": "mfc-montevideo",
-     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/beaca04cba4fc2046d631dd8e5af0f8d.jpg",
+     "id": 1289,
+     "nombre": "LF Buceo",
+     "slug": "lf-buceo",
+     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/dcfb6f2b157df6fa3e924dd57c336072.jpg",
+     "pos": 2,
+     "pts": 29
+    },
+    {
+     "id": 888,
+     "nombre": "Keloke Futbol Club",
+     "slug": "keloke-futbol-club",
+     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69cc107b295d3.jpeg",
      "pos": 3,
-     "pts": 23
+     "pts": 27
     },
     {
      "id": 873,
@@ -1110,15 +1104,15 @@
      "slug": "el-vapa",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/6642059a1cd14.jpeg",
      "pos": 4,
-     "pts": 23
+     "pts": 25
     },
     {
-     "id": 888,
-     "nombre": "Keloke Futbol Club",
-     "slug": "keloke-futbol-club",
-     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69cc107b295d3.jpeg",
+     "id": 121,
+     "nombre": "MFC Montevideo",
+     "slug": "mfc-montevideo",
+     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/beaca04cba4fc2046d631dd8e5af0f8d.jpg",
      "pos": 5,
-     "pts": 21
+     "pts": 23
     },
     {
      "id": 1147,
@@ -1126,7 +1120,7 @@
      "slug": "parque-guarani",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69fcf38992603.png",
      "pos": 6,
-     "pts": 20
+     "pts": 23
     },
     {
      "id": 1291,
@@ -1150,23 +1144,23 @@
      "slug": "safaera-fc",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/6661dc8a9cb19.png",
      "pos": 9,
-     "pts": 12
-    },
-    {
-     "id": 1202,
-     "nombre": "Eltekadisco",
-     "slug": "eltekadisco",
-     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69b066918d612.jpeg",
-     "pos": 10,
-     "pts": 12
+     "pts": 15
     },
     {
      "id": 1197,
      "nombre": "EduSkol",
      "slug": "eduskol",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69a07b90bec4b.jpeg",
+     "pos": 10,
+     "pts": 14
+    },
+    {
+     "id": 1202,
+     "nombre": "Eltekadisco",
+     "slug": "eltekadisco",
+     "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/69b066918d612.jpeg",
      "pos": 11,
-     "pts": 11
+     "pts": 12
     },
     {
      "id": 1109,
