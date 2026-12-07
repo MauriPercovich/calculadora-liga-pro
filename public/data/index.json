@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T20:34:13.832Z",
+ "actualizado": "2026-12-07T02:07:11.795Z",
  "torneo": "Clausura 2026",
  "divisionales": [
   {
@@ -774,11 +774,11 @@
       {
        "equipoId": 1184,
        "objetivo": "desciende",
-       "de": 0.024,
+       "de": 0.022,
        "a": 1
       }
      ],
-     "max": 0.976
+     "max": 0.978
     },
     {
      "partido": {
@@ -802,39 +802,39 @@
       {
        "equipoId": 1164,
        "objetivo": "desciende",
-       "de": 0.976,
+       "de": 0.978,
        "a": 1
       }
      ],
-     "max": 0.02400000000000002
+     "max": 0.02200000000000002
     },
     {
      "partido": {
-      "id": 30875,
+      "id": 30873,
       "fecha": 11,
       "dia": "2026-11-15",
       "hora": null,
       "cancha": "Pro Fútbol",
-      "a": 707,
-      "b": 879,
-      "golesA": 5,
-      "golesB": 6,
+      "a": 1084,
+      "b": 61,
+      "golesA": 3,
+      "golesB": 0,
       "fase": "regular"
      },
      "antes": [
-      0.2987120403709815,
-      0.14662892304989916,
-      0.5546590365791194
+      0.9057435952729113,
+      0.05993153270147772,
+      0.03432487202561108
      ],
      "cambios": [
       {
-       "equipoId": 879,
+       "equipoId": 1084,
        "objetivo": "campeon",
-       "de": 0.016,
-       "a": 0
+       "de": 0.786,
+       "a": 0.8
       }
      ],
-     "max": 0.016
+     "max": 0.014000000000000012
     }
    ],
    "equipos": [
@@ -852,7 +852,7 @@
      "slug": "la-costa-fc",
      "escudo": "https://d35aopncnu5nn7.cloudfront.net/equipos/escudos/60e3a81bb2f55.png",
      "pos": 2,
-     "pts": 26
+     "pts": 29
     },
     {
      "id": 879,

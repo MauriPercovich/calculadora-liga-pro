@@ -20,6 +20,31 @@
   "detalle": "Chiche FC: oficial 18, por resultados 15"
  },
  {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Aston Montevideo: oficial 31, por resultados 28"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Seupo F.C: oficial 28, por resultados 27"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Vagabanda: oficial 27, por resultados 26"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "By Hormiga: oficial 25, por resultados 22"
+ },
+ {
+  "torneoId": 546,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Bresca FC: oficial 10, por resultados 7"
+ },
+ {
   "torneoId": 549,
   "tipo": "ajuste-de-puntos",
   "detalle": "Inter Mitente FC: oficial 34, por resultados 28"
@@ -60,29 +85,44 @@
   "detalle": "Ligamentos Cruzeiro: oficial 12, por resultados 11"
  },
  {
-  "torneoId": 546,
+  "torneoId": 554,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Aston Montevideo: oficial 31, por resultados 28"
+  "detalle": "Porte FC (D): oficial 34, por resultados 33"
  },
  {
-  "torneoId": 546,
+  "torneoId": 554,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Seupo F.C: oficial 28, por resultados 27"
+  "detalle": "La Costa FC: oficial 29, por resultados 23"
  },
  {
-  "torneoId": 546,
+  "torneoId": 554,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Vagabanda: oficial 27, por resultados 26"
+  "detalle": "FC Fernetbache (D): oficial 24, por resultados 23"
  },
  {
-  "torneoId": 546,
+  "torneoId": 554,
   "tipo": "ajuste-de-puntos",
-  "detalle": "By Hormiga: oficial 25, por resultados 22"
+  "detalle": "La Bufarra: oficial 23, por resultados 19"
  },
  {
-  "torneoId": 546,
+  "torneoId": 554,
   "tipo": "ajuste-de-puntos",
-  "detalle": "Bresca FC: oficial 10, por resultados 7"
+  "detalle": "Berges FC (D): oficial 18, por resultados 14"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Falta Envido (D): oficial 12, por resultados 9"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "Prestcold FC: oficial 10, por resultados 9"
+ },
+ {
+  "torneoId": 554,
+  "tipo": "ajuste-de-puntos",
+  "detalle": "La Bomba: oficial 5, por resultados 4"
  },
  {
   "torneoId": 555,
@@ -118,45 +158,5 @@
   "torneoId": 555,
   "tipo": "ajuste-de-puntos",
   "detalle": "EduSkol: oficial 14, por resultados 11"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Porte FC (D): oficial 34, por resultados 33"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Costa FC: oficial 26, por resultados 23"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "FC Fernetbache (D): oficial 24, por resultados 23"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Bufarra: oficial 23, por resultados 19"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Berges FC (D): oficial 18, por resultados 14"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Falta Envido (D): oficial 12, por resultados 9"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "Prestcold FC: oficial 10, por resultados 9"
- },
- {
-  "torneoId": 554,
-  "tipo": "ajuste-de-puntos",
-  "detalle": "La Bomba: oficial 5, por resultados 4"
  }
 ]
